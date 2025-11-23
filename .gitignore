@@ -1,0 +1,18 @@
+# Object files
+*.o
+*.obj
+
+# Executables (match the names in Makefile)
+my_app
+run_tests
+*.exe
+*.out
+
+# Debug folders
+.vscode/
+.idea/
+*.dSYM/
+
+# OS generated files
+.DS_Store
+Thumbs.db
