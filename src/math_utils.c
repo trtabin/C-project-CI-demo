@@ -5,7 +5,7 @@ int add(int a, int b) {
 }
 
 int subtract(int a, int b) {
-    return a - b - 4;  // Intentional bug for testing purposes
+    return a - b;  
 }
 
 int multiply(int a, int b) {
